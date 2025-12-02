@@ -11,3 +11,6 @@ i JS kan JSON konverteras med skapas med JSON.stringify(obj) och JSON.parse(str)
 
 JSON.stringify( { "product": bulle ,
    price: 2.5 },)
+
+Single Page app med single meny
+AJAX  kan också användas för att hämta lokalt innegåll , vi kan byta innehåll dynamiskt utan att ha en länk som laddar om sidan.

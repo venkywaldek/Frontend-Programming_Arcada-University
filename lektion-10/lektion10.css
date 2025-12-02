@@ -1,22 +1,42 @@
-body{
-  background-color: dark;
-  background: rgb(24, 2, 2);
-
-}
-.title{
+.title {
   font-weight: 700;
   background-color: aquamarine;
   padding: 5px;
   border-radius: 5px;
-  border: 1px solid  ;
+  border: 1px solid;
 }
 
-#joke {
+#page-joke {
   background-color: aqua;
   padding: 5px;
   margin: 5px;
   border: 1px solid black;
   border-radius: 5px;
-  box-shadow: inset;
-color: brown;
+  color: brown;
+}
+
+.menu-item {
+  padding: 5px;
+  font-weight: bold;
+  border: 1px solid white;
+  width: 150px;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  background-color: blanchedalmond;
+}
+#page-container {
+  padding: 5px;
+  width: 800px;
+  margin-bottom: 5px;
+}
+
+#page-container > div {
+  margin: 10px;
+}
+
+.hidden {
+  display: none;
 }
